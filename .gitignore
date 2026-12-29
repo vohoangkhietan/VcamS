@@ -2,6 +2,10 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 *.log
+.venv_build/
+build/
+dist/
+*.spec
 iPhone/VCamReceiver/build/
 iPhone/VCamReceiver/dist/
 iPhone/VCamReceiver/*.xcodeproj/
