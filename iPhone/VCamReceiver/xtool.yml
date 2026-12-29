@@ -1,0 +1,7 @@
+version: 1
+bundleID: com.vcams.receiver
+product: VCamReceiver
+infoPath: VCamReceiver-Info.plist
+extensions:
+  - product: BroadcastExtension
+    infoPath: BroadcastExtension-Info.plist

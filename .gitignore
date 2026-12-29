@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+iPhone/VCamReceiver/build/
+iPhone/VCamReceiver/dist/
+iPhone/VCamReceiver/*.xcodeproj/
+.xtool/
+graphify-out/.graphify_*

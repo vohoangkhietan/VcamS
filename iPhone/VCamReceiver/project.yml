@@ -1,0 +1,38 @@
+name: VCamReceiver
+options:
+  bundleIdPrefix: com.vcams
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+    ONLY_ACTIVE_ARCH: NO
+targets:
+  VCamReceiver:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources/VCamReceiver
+    info:
+      path: VCamReceiver-Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vcams.receiver
+        GENERATE_INFOPLIST_FILE: NO
+    dependencies:
+      - target: BroadcastExtension
+        embed: true
+  BroadcastExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Sources/BroadcastExtension
+    info:
+      path: BroadcastExtension-Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vcams.receiver.BroadcastExtension
+        GENERATE_INFOPLIST_FILE: NO
+        APPLICATION_EXTENSION_API_ONLY: YES

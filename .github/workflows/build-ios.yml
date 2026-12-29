@@ -1,0 +1,52 @@
+name: Build iOS VCamReceiver Unsigned IPA
+
+on:
+  push:
+    branches: [ main, master ]
+    paths:
+      - 'iPhone/VCamReceiver/**'
+      - '.github/workflows/build-ios.yml'
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: iPhone/VCamReceiver
+        run: xcodegen generate
+
+      - name: Build unsigned Release app
+        working-directory: iPhone/VCamReceiver
+        run: |
+          xcodebuild \
+            -project VCamReceiver.xcodeproj \
+            -scheme VCamReceiver \
+            -configuration Release \
+            -sdk iphoneos \
+            -arch arm64 \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            clean build
+
+      - name: Package unsigned IPA for TrollStore
+        working-directory: iPhone/VCamReceiver
+        run: |
+          mkdir -p dist/Payload
+          cp -R build/Build/Products/Release-iphoneos/VCamReceiver.app dist/Payload/
+          cd dist
+          zip -r VCamReceiver-unsigned.ipa Payload
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: VCamReceiver-unsigned-ipa
+          path: iPhone/VCamReceiver/dist/VCamReceiver-unsigned.ipa

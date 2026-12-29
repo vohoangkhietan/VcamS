@@ -1,0 +1,170 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1798568706.7561336,
+    "seen": 1798569543.7703588,
+    "ast_hash": "006012ec5a3dce23a1175d927b6408ad",
+    "semantic_hash": "006012ec5a3dce23a1175d927b6408ad"
+  },
+  "Tests/WindowsTests/test_device_detector.py": {
+    "mtime": 1798568929.6835506,
+    "seen": 1798569543.7703588,
+    "ast_hash": "0cd769cac300d53b8796fc8f26376ed4",
+    "semantic_hash": "0cd769cac300d53b8796fc8f26376ed4"
+  },
+  "Windows/DeviceManager/__init__.py": {
+    "mtime": 1798568874.5480435,
+    "seen": 1798569543.7703588,
+    "ast_hash": "c4b380006b78013f9b39065cae293350",
+    "semantic_hash": "c4b380006b78013f9b39065cae293350"
+  },
+  "Windows/DeviceManager/device_detector.py": {
+    "mtime": 1798568929.627051,
+    "seen": 1798569543.7703588,
+    "ast_hash": "21f159a7673765297b951e6eb681636d",
+    "semantic_hash": "21f159a7673765297b951e6eb681636d"
+  },
+  "Windows/DeviceManager/models.py": {
+    "mtime": 1798568874.5402389,
+    "seen": 1798569543.7703588,
+    "ast_hash": "6d3752f9e50d39c04697e6ca6f261147",
+    "semantic_hash": "6d3752f9e50d39c04697e6ca6f261147"
+  },
+  "Windows/USBTransport/__init__.py": {
+    "mtime": 1798568889.3671763,
+    "seen": 1798569543.7703588,
+    "ast_hash": "31f1077a8155cb9a5df3c976236f9c4e",
+    "semantic_hash": "31f1077a8155cb9a5df3c976236f9c4e"
+  },
+  "Windows/USBTransport/base_transport.py": {
+    "mtime": 1798568889.350176,
+    "seen": 1798569543.7703588,
+    "ast_hash": "c8d6fa291eca32d69f4b8025a98aefd5",
+    "semantic_hash": "c8d6fa291eca32d69f4b8025a98aefd5"
+  },
+  "Windows/USBTransport/usb_transport.py": {
+    "mtime": 1798568929.6615512,
+    "seen": 1798569543.7703588,
+    "ast_hash": "4ab6edcec8e08a95d47e24677872d837",
+    "semantic_hash": "4ab6edcec8e08a95d47e24677872d837"
+  },
+  "Windows/phase1_detect.py": {
+    "mtime": 1798568903.1056142,
+    "seen": 1798569543.7703588,
+    "ast_hash": "f3d0c6269b74d1130db4088eeb172308",
+    "semantic_hash": "f3d0c6269b74d1130db4088eeb172308"
+  },
+  "Tests/WindowsTests/test_protocol_and_mirror.py": {
+    "mtime": 1798569936.0879111,
+    "seen": 1798569941.8878207,
+    "ast_hash": "5e1055fc077a198431bcba00402c67e6",
+    "semantic_hash": ""
+  },
+  "Windows/Protocol/__init__.py": {
+    "mtime": 1798569891.101319,
+    "seen": 1798569941.8878207,
+    "ast_hash": "409945c35add7f4f4561faeced6bd545",
+    "semantic_hash": ""
+  },
+  "Windows/Protocol/packet.py": {
+    "mtime": 1798569891.0769176,
+    "seen": 1798569941.8878207,
+    "ast_hash": "48128cc85e29072fefb4eab512e543b2",
+    "semantic_hash": ""
+  },
+  "Windows/ScreenMirroring/__init__.py": {
+    "mtime": 1798569907.2433622,
+    "seen": 1798569941.8878207,
+    "ast_hash": "19c850556843eaed74016056aa526249",
+    "semantic_hash": ""
+  },
+  "Windows/ScreenMirroring/mirror_receiver.py": {
+    "mtime": 1798569907.213361,
+    "seen": 1798569941.8878207,
+    "ast_hash": "584d0d39708276ec5c85599d44bcf333",
+    "semantic_hash": ""
+  },
+  "Windows/phase2_mirror.py": {
+    "mtime": 1798569907.3258681,
+    "seen": 1798569941.8878207,
+    "ast_hash": "178c72b91768297cb9d240872da83813",
+    "semantic_hash": ""
+  },
+  "iPhone/VCamReceiver/Package.swift": {
+    "mtime": 1798569915.563416,
+    "seen": 1798569941.8878207,
+    "ast_hash": "934a9d722320843114cf9b1cbc680907",
+    "semantic_hash": ""
+  },
+  "iPhone/VCamReceiver/Sources/BroadcastExtension/SampleHandler.swift": {
+    "mtime": 1798569927.7629042,
+    "seen": 1798569941.8878207,
+    "ast_hash": "029b446aea1beb8fc934547f55e33546",
+    "semantic_hash": ""
+  },
+  "iPhone/VCamReceiver/Sources/VCamReceiver/AppDelegate.swift": {
+    "mtime": 1798569927.6469047,
+    "seen": 1798569941.8878207,
+    "ast_hash": "4600f4f4071c44c545e14b23233ffc19",
+    "semantic_hash": ""
+  },
+  "iPhone/VCamReceiver/Sources/VCamReceiver/ReceiverViewController.swift": {
+    "mtime": 1798569927.6604037,
+    "seen": 1798569941.8878207,
+    "ast_hash": "c1172ff2c0cf0000ad551b26a161c764",
+    "semantic_hash": ""
+  },
+  "iPhone/VCamReceiver/xtool.yml": {
+    "mtime": 1798569915.5759182,
+    "seen": 1798569941.8878207,
+    "ast_hash": "f8fece3231f4e4299019abd3f429262c",
+    "semantic_hash": ""
+  },
+  ".claude/CLAUDE.md": {
+    "mtime": 1798568706.9475665,
+    "seen": 1798569941.8878207,
+    "ast_hash": "9b31786b637be3c13978bec4c2330752",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1798568706.4248478,
+    "seen": 1798569941.8878207,
+    "ast_hash": "83002ea5db332b40a385c8bc35c52169",
+    "semantic_hash": ""
+  },
+  "Documentation/Build.md": {
+    "mtime": 1798569936.0991588,
+    "seen": 1798569941.8878207,
+    "ast_hash": "93e5d2ea6aa86b8b75641505ea8111f0",
+    "semantic_hash": ""
+  },
+  "Documentation/USB.md": {
+    "mtime": 1798568903.174492,
+    "seen": 1798569941.8878207,
+    "ast_hash": "0f281922ca1e944f46c213ce478a20b4",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1798568874.3366911,
+    "seen": 1798569941.8878207,
+    "ast_hash": "382cccc04a899695c55bb0bef4d37bc2",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1798568873.9764218,
+    "seen": 1798569941.8878207,
+    "ast_hash": "1c31ef93e7091ba548da7dce91c9ceae",
+    "semantic_hash": ""
+  },
+  ".github/workflows/build-ios.yml": {
+    "mtime": 1798572784.3798528,
+    "seen": 1798572789.3207095,
+    "ast_hash": "3d51c374c48f29c2f537e7ecbb19ae80",
+    "semantic_hash": ""
+  },
+  "iPhone/VCamReceiver/project.yml": {
+    "mtime": 1798572784.244632,
+    "seen": 1798572789.3207095,
+    "ast_hash": "5532d1124a51d96d90a188dc370642b3",
+    "semantic_hash": ""
+  }
+}
